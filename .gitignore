@@ -1,0 +1,29 @@
+
+# Sensitive WordPress configuration
+wp-config.php
+
+# Customer and product uploaded media
+wp-content/uploads/
+
+# Temporary files
+wp-content/upgrade/
+
+# Backup files
+*.zip
+*.sql
+
+# Cache
+wp-content/cache/
+wp-content/litespeed/
+
+# Debug logs
+*.log
+error_log
+
+# Environment secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
