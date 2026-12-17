@@ -44,7 +44,7 @@ body.admin-bar .fixed-top { margin-top: 32px; }
 .product-item a.add_to_cart_button.loading { opacity: .6; }
 .product-item a.add_to_cart_button.loading::after { content: "\f110"; font-family: "Font Awesome 5 Free"; font-weight: 900; margin-left: 6px; animation: fa-spin 1s infinite linear; display: inline-block; }
 .product-item a.add_to_cart_button.added::after { content: "\f00c"; font-family: "Font Awesome 5 Free"; font-weight: 900; margin-left: 6px; color: var(--primary); }
-.foody-products { clear: both; }
+.foody-products { clear: both; }    
 
 /* ---------- Shop toolbar & responsive category filter ---------- */
 .woocommerce .woocommerce-result-count { float: left; margin: 0 0 1.5rem; line-height: 46px; color: #777; }
