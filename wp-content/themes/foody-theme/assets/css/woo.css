@@ -46,10 +46,21 @@ body.admin-bar .fixed-top { margin-top: 32px; }
 .product-item a.add_to_cart_button.added::after { content: "\f00c"; font-family: "Font Awesome 5 Free"; font-weight: 900; margin-left: 6px; color: var(--primary); }
 .foody-products { clear: both; }
 
-/* ---------- Shop toolbar ---------- */
+/* ---------- Shop toolbar & responsive category filter ---------- */
 .woocommerce .woocommerce-result-count { float: left; margin: 0 0 1.5rem; line-height: 46px; color: #777; }
 .woocommerce .woocommerce-ordering { float: right; margin: 0 0 1.5rem; }
 .woocommerce .woocommerce-ordering select { border: 1px solid #dee2e6; padding: .6rem 2rem .6rem 1rem; border-radius: 50rem; background: #fff; }
+.foody-cat-count { background: rgba(60, 184, 21, .14); color: var(--primary); font-weight: 600; }
+.nav-pills .nav-item .btn.active .foody-cat-count { background: rgba(255, 255, 255, .25); color: #fff; }
+@media (max-width: 767.98px) {
+	.foody-shop-filter-bar { flex-direction: column; align-items: stretch !important; }
+	.foody-cat-filter { overflow-x: auto; flex-wrap: nowrap !important; padding-bottom: .35rem; -webkit-overflow-scrolling: touch; }
+	.foody-cat-filter .nav-item { flex: 0 0 auto; }
+	.woocommerce .woocommerce-result-count,
+	.woocommerce .woocommerce-ordering { float: none; width: 100%; margin-bottom: 1rem; }
+	.woocommerce .woocommerce-result-count { line-height: 1.5; }
+	.woocommerce .woocommerce-ordering select { width: 100%; }
+}
 
 /* ---------- Buttons ---------- */
 .woocommerce a.button, .woocommerce button.button, .woocommerce input.button, .woocommerce #respond input#submit,
